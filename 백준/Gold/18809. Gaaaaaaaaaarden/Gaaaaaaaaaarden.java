@@ -60,8 +60,6 @@ public class Main {
 
         if (g > G || r > R) return;
 
-        if (candidates.size() - idx < (G - g) + (R - r)) return;
-
         // 미배치
         dfs(idx + 1, g, r);
 
